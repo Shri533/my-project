@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Georgia', serif;
+
+  --color-natural-cream: #FDFCF8;
+  --color-natural-sage: #F2F4EF;
+  --color-natural-green: #7D8F69;
+  --color-natural-terracotta: #D68C7A;
+  --color-natural-text-main: #3E4238;
+  --color-natural-text-light: #7A7E74;
+  --color-natural-border: #E2E4DC;
+}
+
+body {
+  @apply font-sans bg-natural-cream text-natural-text-main;
+}
+
+h1, h2, h3, .font-serif {
+  @apply font-serif;
+}
